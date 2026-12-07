@@ -1523,8 +1523,8 @@ components:
             emailSource: ETMP
         individualDetails:
           title: Mr
-          firstName: John
-          lastName: Doe
+          firstName: Testnamefirst
+          lastName: Testnamelast
           dateOfBirth: '2069-06-06'
           districtNumber: xyz
           customerType: MTD(ITSA)
@@ -1687,8 +1687,8 @@ components:
             emailSource: ETMP
         individualDetails:
           title: Mr
-          firstName: John
-          lastName: Doe
+          firstName: Testnamefirst
+          lastName: Testnamelast
           dateOfBirth: '2069-06-06'
           districtNumber: xyz
           customerType: MTD(ITSA)
@@ -1846,8 +1846,8 @@ components:
             emailSource: ETMP
         individualDetails:
           title: Mr
-          firstName: John
-          lastName: Doe
+          firstName: Testnamefirst
+          lastName: Testnamelast
           dateOfBirth: '2069-06-06'
         addresses:
           - addressType: ppob
@@ -1982,8 +1982,8 @@ components:
             idValue: '1234567890'
         individualDetails:
           title: Mr
-          firstName: John
-          lastName: Doe
+          firstName: Testnamefirst
+          lastName: Testnamelast
           dateOfBirth: '2069-06-06'
           districtNumber: xyz
           customerType: MTD(ITSA)

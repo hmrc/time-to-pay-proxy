@@ -31,8 +31,8 @@ object ChargeInfoTestData {
         ),
         individualDetails = IndividualDetails(
           title = Some(Title("Mr")),
-          firstName = Some(FirstName("John")),
-          lastName = Some(LastName("Doe")),
+          firstName = Some(FirstName("Testnamefirst")),
+          lastName = Some(LastName("Testnamelast")),
           dateOfBirth = Some(DateOfBirth(LocalDate.parse("1980-01-01"))),
           districtNumber = Some(DistrictNumber("1234")),
           customerType = CustomerType.ItsaMigtrated,
@@ -104,8 +104,8 @@ object ChargeInfoTestData {
         ),
         individualDetails = IndividualDetails(
           title = Some(Title("Mr")),
-          firstName = Some(FirstName("John")),
-          lastName = Some(LastName("Doe")),
+          firstName = Some(FirstName("Testnamefirst")),
+          lastName = Some(LastName("Testnamelast")),
           dateOfBirth = Some(DateOfBirth(LocalDate.parse("1980-01-01"))),
           districtNumber = Some(DistrictNumber("1234")),
           customerType = CustomerType.ItsaMigtrated,
@@ -195,8 +195,8 @@ object ChargeInfoTestData {
             |    "customerType" : "MTD(ITSA)",
             |    "dateOfBirth" : "1980-01-01",
             |    "districtNumber" : "1234",
-            |    "firstName" : "John",
-            |    "lastName" : "Doe",
+            |    "firstName" : "Testnamefirst",
+            |    "lastName" : "Testnamelast",
             |    "title" : "Mr",
             |    "transitionToCDCS" : true
             |  },
@@ -330,8 +330,8 @@ object ChargeInfoTestData {
             |    "customerType" : "MTD(ITSA)",
             |    "dateOfBirth" : "1980-01-01",
             |    "districtNumber" : "1234",
-            |    "firstName" : "John",
-            |    "lastName" : "Doe",
+            |    "firstName" : "Testnamefirst",
+            |    "lastName" : "Testnamelast",
             |    "title" : "Mr",
             |    "transitionToCDCS" : true
             |  },
