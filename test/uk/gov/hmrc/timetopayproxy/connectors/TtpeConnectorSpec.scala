@@ -135,9 +135,9 @@ class TtpeConnectorSpec
           rls = Some(Rls(true)),
           contactDetails = Some(
             ContactDetails(
-              telephoneNumber = Some(TelephoneNumber("telephone-number")),
-              fax = Some(Fax("fax-number")),
-              mobile = Some(Mobile("mobile-number")),
+              telephoneNumber = Some(TelephoneNumber("020 7946 0000")),
+              fax = Some(Fax("020 7946 0001")),
+              mobile = Some(Mobile("07700900000")),
               emailAddress = Some(Email("email address")),
               emailSource = Some(EmailSource("email source"))
             )
@@ -205,9 +205,9 @@ class TtpeConnectorSpec
           rls = Some(Rls(true)),
           contactDetails = Some(
             ContactDetails(
-              telephoneNumber = Some(TelephoneNumber("telephone-number")),
-              fax = Some(Fax("fax-number")),
-              mobile = Some(Mobile("mobile-number")),
+              telephoneNumber = Some(TelephoneNumber("020 7946 0000")),
+              fax = Some(Fax("020 7946 0001")),
+              mobile = Some(Mobile("07700900000")),
               emailAddress = Some(Email("email address")),
               emailSource = Some(EmailSource("email source"))
             )
