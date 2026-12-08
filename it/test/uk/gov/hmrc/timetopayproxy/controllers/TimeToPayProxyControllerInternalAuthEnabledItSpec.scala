@@ -59,8 +59,8 @@ class TimeToPayProxyControllerInternalAuthEnabledItSpec extends IntegrationBaseS
         ),
         individualDetails = IndividualDetails(
           title = Some(Title("Mr")),
-          firstName = Some(FirstName("John")),
-          lastName = Some(LastName("Doe")),
+          firstName = Some(FirstName("Testnamefirst")),
+          lastName = Some(LastName("Testnamelast")),
           dateOfBirth = Some(DateOfBirth(LocalDate.parse("1980-01-01"))),
           districtNumber = Some(DistrictNumber("1234")),
           customerType = CustomerType.ItsaMigtrated,
