@@ -49,9 +49,9 @@ object ChargeInfoTestData {
             rls = Some(Rls(true)),
             contactDetails = Some(
               ContactDetails(
-                telephoneNumber = Some(TelephoneNumber("telephone-number")),
-                fax = Some(Fax("fax-number")),
-                mobile = Some(Mobile("mobile-number")),
+                telephoneNumber = Some(TelephoneNumber("020 7946 0000")),
+                fax = Some(Fax("020 7946 0001")),
+                mobile = Some(Mobile("07700900000")),
                 emailAddress = Some(Email("email address")),
                 emailSource = Some(EmailSource("ETMP"))
               )
@@ -122,9 +122,9 @@ object ChargeInfoTestData {
             rls = Some(Rls(true)),
             contactDetails = Some(
               ContactDetails(
-                telephoneNumber = Some(TelephoneNumber("telephone-number")),
-                fax = Some(Fax("fax-number")),
-                mobile = Some(Mobile("mobile-number")),
+                telephoneNumber = Some(TelephoneNumber("020 7946 0000")),
+                fax = Some(Fax("020 7946 0001")),
+                mobile = Some(Mobile("07700900000")),
                 emailAddress = Some(Email("email address")),
                 emailSource = Some(EmailSource("ETMP"))
               )
@@ -211,9 +211,9 @@ object ChargeInfoTestData {
             |      "contactDetails" : {
             |        "emailAddress" : "email address",
             |        "emailSource" : "ETMP",
-            |        "fax" : "fax-number",
-            |        "mobile" : "mobile-number",
-            |        "telephoneNumber" : "telephone-number"
+            |        "fax" : "020 7946 0001",
+            |        "mobile" : "07700900000",
+            |        "telephoneNumber" : "020 7946 0000"
             |      },
             |      "postCode" : "AB12 3CD",
             |      "postcodeHistory" : [
@@ -346,9 +346,9 @@ object ChargeInfoTestData {
             |      "contactDetails" : {
             |        "emailAddress" : "email address",
             |        "emailSource" : "ETMP",
-            |        "fax" : "fax-number",
-            |        "mobile" : "mobile-number",
-            |        "telephoneNumber" : "telephone-number"
+            |        "fax" : "020 7946 0001",
+            |        "mobile" : "07700900000",
+            |        "telephoneNumber" : "020 7946 0000"
             |      },
             |      "postCode" : "AB12 3CD",
             |      "postcodeHistory" : [
