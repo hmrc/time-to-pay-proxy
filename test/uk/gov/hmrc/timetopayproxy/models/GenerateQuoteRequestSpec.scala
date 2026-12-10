@@ -38,7 +38,7 @@ class GenerateQuoteRequestSpec extends AnyWordSpec with Matchers {
       Some(LocalDate.of(2021, 5, 13)),
       PaymentPlanType.TimeToPay
     ),
-    List(CustomerPostCode(PostCode("NW9 5XW"), LocalDate.of(2021, 5, 13))),
+    List(CustomerPostCode(PostCode("AA1 1AA"), LocalDate.of(2021, 5, 13))),
     List(
       QuoteDebtItemCharge(
         DebtItemChargeId("debtItemChargeId1"),
@@ -69,7 +69,7 @@ class GenerateQuoteRequestSpec extends AnyWordSpec with Matchers {
     |  },
     |  "customerPostCodes": [
     |    {
-    |      "addressPostcode": "NW9 5XW",
+    |      "addressPostcode": "AA1 1AA",
     |      "postcodeDate": "2021-05-13"
     |    }
     |  ],
@@ -99,7 +99,7 @@ class GenerateQuoteRequestSpec extends AnyWordSpec with Matchers {
     initialPaymentAmount: BigDecimal = 100,
     originalDebtAmount: BigDecimal = 100,
     paymentAmount: BigDecimal = 100,
-    addressPostcode: String = "NW9 5XW",
+    addressPostcode: String = "AA1 1AA",
     debtItemChargeId: String = "debtItemChargeId1",
     quoteType: String = "instalmentAmount",
     regimeType: String = "SA"

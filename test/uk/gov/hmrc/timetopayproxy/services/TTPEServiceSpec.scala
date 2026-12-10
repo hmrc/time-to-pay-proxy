@@ -81,10 +81,10 @@ class TTPEServiceSpec extends AnyFreeSpec with MockFactory {
             emailSource = Some(EmailSource("email source"))
           )
         ),
-        postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+        postCode = Some(ChargeInfoPostCode("AA1 1AA")),
         postcodeHistory = List(
           PostCodeInfo(
-            ChargeInfoPostCode("AB12 3CD"),
+            ChargeInfoPostCode("AA1 1AA"),
             LocalDate.parse("2020-01-01")
           )
         )

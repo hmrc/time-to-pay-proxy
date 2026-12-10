@@ -142,9 +142,9 @@ class TtpeConnectorSpec
               emailSource = Some(EmailSource("email source"))
             )
           ),
-          postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+          postCode = Some(ChargeInfoPostCode("AA1 1AA")),
           postcodeHistory = List(
-            PostCodeInfo(addressPostcode = ChargeInfoPostCode("AB12 3CD"), postcodeDate = LocalDate.parse("2020-01-01"))
+            PostCodeInfo(addressPostcode = ChargeInfoPostCode("AA1 1AA"), postcodeDate = LocalDate.parse("2020-01-01"))
           )
         )
       ),
@@ -212,9 +212,9 @@ class TtpeConnectorSpec
               emailSource = Some(EmailSource("email source"))
             )
           ),
-          postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+          postCode = Some(ChargeInfoPostCode("AA1 1AA")),
           postcodeHistory = List(
-            PostCodeInfo(addressPostcode = ChargeInfoPostCode("AB12 3CD"), postcodeDate = LocalDate.parse("2020-01-01"))
+            PostCodeInfo(addressPostcode = ChargeInfoPostCode("AA1 1AA"), postcodeDate = LocalDate.parse("2020-01-01"))
           )
         )
       ),
