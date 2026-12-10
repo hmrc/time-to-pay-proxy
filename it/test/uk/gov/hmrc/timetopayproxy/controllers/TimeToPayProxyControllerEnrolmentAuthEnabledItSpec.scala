@@ -504,10 +504,10 @@ class TimeToPayProxyControllerEnrolmentAuthEnabledItSpec extends IntegrationBase
                 emailSource = Some(EmailSource("email source"))
               )
             ),
-            postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+            postCode = Some(ChargeInfoPostCode("AA1 1AA")),
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
