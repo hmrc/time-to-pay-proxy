@@ -3,14 +3,14 @@ import sbt.*
 
 object AppDependencies {
 
-  private val BootstrapPlayVersion = "10.8.0"
+  private val BootstrapPlayVersion = "10.9.0"
 
   val compile = Seq(
     // This is necessary until the HMRC/Play dependencies bring in the version of Jackson that is not insecure.
     "com.fasterxml.jackson.core" % "jackson-core"              % "2.22.4",
     "uk.gov.hmrc"               %% "bootstrap-backend-play-30" % BootstrapPlayVersion,
     "org.typelevel"             %% "cats-core"                 % "2.13.0",
-    "com.beachape"              %% "enumeratum-play-json"      % "1.9.8"
+    "com.beachape"              %% "enumeratum-play-json"      % "1.9.9"
   )
 
   val test = Seq(
@@ -21,13 +21,13 @@ object AppDependencies {
     "com.fasterxml.jackson.module" %% "jackson-module-scala"   % "2.22.4"             % Test,
     "com.vladsch.flexmark"          % "flexmark-all"           % "0.64.8"             % Test,
     "org.scalatestplus.play"       %% "scalatestplus-play"     % "7.0.2"              % Test,
-    "com.networknt"                 % "json-schema-validator"  % "2.0.4"              % Test,
+    "com.networknt"                 % "json-schema-validator"  % "2.0.8"              % Test,
     "com.softwaremill.quicklens"   %% "quicklens"              % "1.9.15"             % Test
   )
 
   val dependencyOverrides = Seq(
-    "uk.gov.hmrc"                  %% "http-verbs-play-30"   % "15.8.0",
-    "org.slf4j"                     % "slf4j-api"            % "2.0.20",
-    "com.google.guava"              % "guava"                % "33.7.2-jre"
+    "uk.gov.hmrc"     %% "http-verbs-play-30" % "15.8.0",
+    "org.slf4j"        % "slf4j-api"          % "2.0.20",
+    "com.google.guava" % "guava"              % "33.7.2-jre"
   )
 }
