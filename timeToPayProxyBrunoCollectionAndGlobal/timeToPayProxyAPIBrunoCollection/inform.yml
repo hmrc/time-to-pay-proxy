@@ -52,11 +52,10 @@ http:
       }
   auth:
     type: bearer
-    token: BXQ3/Treo4kQCZvVcCqKPnhmmE09OUN55pXg1RF6Zipp5VHpqDWsug25DwwQ6r8inFHQiIQAIaeuVn8mutbUw5Bitiv1Jw1T/CcyyoBlE0GmScxFOs8/j1lOh6LJy2zi4BGVQBZ5qiLONk7oyqCs2froSsXqIEA3SZ3G7np1jCJ21PvYqab0b4rsMF2co5Eb/SsCJHiDyv5jJQREo7nuFQ==
+    token: BXQ3/Treo4kQCZvVcCqKPiickGQhHvP3iH9Dl3AEwWf4mPlvMLtZbpCtcQwPxEGcPBowzE04cO5vhVCpBMXIXLvq0y7opfSlH4ADg8zljMwtAF1hVUoGrk8r4QsC5E4U4BGVQBZ5qiLONk7oyqCs2b0VyRAjxKgULn7t6+ggDpY2Ai0S3MLSIGikh6FvWENR/SsCJHiDyv5jJQREo7nuFQ==
 
 settings:
   encodeUrl: true
   timeout: 0
   followRedirects: true
   maxRedirects: 5
-  forwardAuthorizationHeader: true
