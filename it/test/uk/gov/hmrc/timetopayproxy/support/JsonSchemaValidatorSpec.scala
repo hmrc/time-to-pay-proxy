@@ -107,7 +107,7 @@ class JsonSchemaValidatorSpec extends AnyWordSpec with Matchers with EitherValue
             |  },
             |  "customerPostCodes": [
             |    {
-            |      "addressPostcode": "NW9 5XW",
+            |      "addressPostcode": "AA1 1AA",
             |      "postcodeDate": "2021-05-13"
             |    }
             |  ],

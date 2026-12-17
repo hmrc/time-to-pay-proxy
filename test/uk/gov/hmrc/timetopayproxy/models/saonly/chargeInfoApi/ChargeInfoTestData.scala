@@ -56,10 +56,10 @@ object ChargeInfoTestData {
                 emailSource = Some(EmailSource("ETMP"))
               )
             ),
-            postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+            postCode = Some(ChargeInfoPostCode("AA1 1AA")),
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
@@ -129,10 +129,10 @@ object ChargeInfoTestData {
                 emailSource = Some(EmailSource("ETMP"))
               )
             ),
-            postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+            postCode = Some(ChargeInfoPostCode("AA1 1AA")),
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
@@ -215,10 +215,10 @@ object ChargeInfoTestData {
             |        "mobile" : "07700900000",
             |        "telephoneNumber" : "020 7946 0000"
             |      },
-            |      "postCode" : "AB12 3CD",
+            |      "postCode" : "AA1 1AA",
             |      "postcodeHistory" : [
             |        {
-            |          "addressPostcode" : "AB12 3CD",
+            |          "addressPostcode" : "AA1 1AA",
             |          "postcodeDate" : "2020-01-01"
             |        }
             |      ],
@@ -350,10 +350,10 @@ object ChargeInfoTestData {
             |        "mobile" : "07700900000",
             |        "telephoneNumber" : "020 7946 0000"
             |      },
-            |      "postCode" : "AB12 3CD",
+            |      "postCode" : "AA1 1AA",
             |      "postcodeHistory" : [
             |        {
-            |          "addressPostcode" : "AB12 3CD",
+            |          "addressPostcode" : "AA1 1AA",
             |          "postcodeDate" : "2020-01-01"
             |        }
             |      ],
@@ -483,10 +483,10 @@ object ChargeInfoTestData {
                 emailSource = None
               )
             ),
-            postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+            postCode = Some(ChargeInfoPostCode("AA1 1AA")),
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
@@ -556,10 +556,10 @@ object ChargeInfoTestData {
                 emailSource = None
               )
             ),
-            postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+            postCode = Some(ChargeInfoPostCode("AA1 1AA")),
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
@@ -630,10 +630,10 @@ object ChargeInfoTestData {
             |      "addressType" : "Address Type",
             |      "addressSource" : "CESA",
             |      "contactDetails" : { },
-            |      "postCode" : "AB12 3CD",
+            |      "postCode" : "AA1 1AA",
             |      "postcodeHistory" : [
             |        {
-            |          "addressPostcode" : "AB12 3CD",
+            |          "addressPostcode" : "AA1 1AA",
             |          "postcodeDate" : "2020-01-01"
             |        }
             |      ],
@@ -747,10 +747,10 @@ object ChargeInfoTestData {
             |      "addressType" : "Address Type",
             |      "addressSource" : "CESA",
             |      "contactDetails" : { },
-            |      "postCode" : "AB12 3CD",
+            |      "postCode" : "AA1 1AA",
             |      "postcodeHistory" : [
             |        {
-            |          "addressPostcode" : "AB12 3CD",
+            |          "addressPostcode" : "AA1 1AA",
             |          "postcodeDate" : "2020-01-01"
             |        }
             |      ],
@@ -868,7 +868,7 @@ object ChargeInfoTestData {
             postCode = None,
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
@@ -933,7 +933,7 @@ object ChargeInfoTestData {
             postCode = None,
             postcodeHistory = List(
               PostCodeInfo(
-                addressPostcode = ChargeInfoPostCode("AB12 3CD"),
+                addressPostcode = ChargeInfoPostCode("AA1 1AA"),
                 postcodeDate = LocalDate.parse("2020-01-01")
               )
             )
@@ -998,7 +998,7 @@ object ChargeInfoTestData {
             |      "addressSource" : "ETMP",
             |      "postcodeHistory" : [
             |        {
-            |          "addressPostcode" : "AB12 3CD",
+            |          "addressPostcode" : "AA1 1AA",
             |          "postcodeDate" : "2020-01-01"
             |        }
             |      ]
@@ -1085,7 +1085,7 @@ object ChargeInfoTestData {
             |      "addressSource" : "ETMP",
             |      "postcodeHistory" : [
             |        {
-            |          "addressPostcode" : "AB12 3CD",
+            |          "addressPostcode" : "AA1 1AA",
             |          "postcodeDate" : "2020-01-01"
             |        }
             |      ]
