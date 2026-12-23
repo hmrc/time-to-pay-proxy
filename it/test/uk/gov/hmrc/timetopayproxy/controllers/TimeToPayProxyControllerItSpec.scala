@@ -100,7 +100,7 @@ class TimeToPayProxyControllerItSpec extends IntegrationBaseSpec {
                     |  ],
                     |  "customerPostCodes": [
                     |    {
-                    |      "addressPostcode": "NW9 5XW",
+                    |      "addressPostcode": "AA1 1AA",
                     |      "postcodeDate": "2021-05-13"
                     |    }
                     |  ],
@@ -289,7 +289,7 @@ class TimeToPayProxyControllerItSpec extends IntegrationBaseSpec {
                   |	],
                   |	"customerPostcodes": [
                   |		{
-                  |			"addressPostcode": "TW3 4QQ",
+                  |			"addressPostcode": "AA1 1AA",
                   |			"postcodeDate": "2019-07-06"
                   |		}
                   |	]
@@ -338,7 +338,7 @@ class TimeToPayProxyControllerItSpec extends IntegrationBaseSpec {
                   |	],
                   |	"customerPostcodes": [
                   |		{
-                  |			"addressPostcode": "TW3 4QQ",
+                  |			"addressPostcode": "AA1 1AA",
                   |			"postcodeDate": "2019-07-06"
                   |		}
                   |	]
@@ -2173,9 +2173,9 @@ class TimeToPayProxyControllerItSpec extends IntegrationBaseSpec {
               emailSource = Some(EmailSource("email source"))
             )
           ),
-          postCode = Some(ChargeInfoPostCode("AB12 3CD")),
+          postCode = Some(ChargeInfoPostCode("AA1 1AA")),
           postcodeHistory = List(
-            PostCodeInfo(addressPostcode = ChargeInfoPostCode("AB12 3CD"), postcodeDate = LocalDate.parse("2020-01-01"))
+            PostCodeInfo(addressPostcode = ChargeInfoPostCode("AA1 1AA"), postcodeDate = LocalDate.parse("2020-01-01"))
           )
         )
       ),

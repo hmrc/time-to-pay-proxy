@@ -315,7 +315,7 @@ trait CreatePlanRequestFixture {
       ),
       List(PaymentInformation(PaymentMethod.Bacs, Some(PaymentReference("ref123")))),
       List(
-        CustomerPostCode(PostCode("NW9 5XW"), LocalDate.parse("2021-05-13"))
+        CustomerPostCode(PostCode("AA1 1AA"), LocalDate.parse("2021-05-13"))
       ),
       List(
         Instalment(
@@ -378,7 +378,7 @@ trait CreatePlanRequestFixture {
     |  ],
     |  "customerPostCodes": [
     |    {
-    |      "addressPostcode": "NW9 5XW",
+    |      "addressPostcode": "AA1 1AA",
     |      "postcodeDate": "2021-05-13"
     |    }
     |  ],
@@ -442,7 +442,7 @@ trait CreatePlanRequestFixture {
     |  ],
     |  "customerPostCodes": [
     |    {
-    |      "addressPostcode": "NW9 5XW",
+    |      "addressPostcode": "AA1 1AA",
     |      "postcodeDate": "2021-05-13"
     |    }
     |  ],
@@ -504,7 +504,7 @@ trait CreatePlanRequestFixture {
     |  ],
     |  "customerPostCodes": [
     |    {
-    |      "addressPostcode": "NW9 5XW",
+    |      "addressPostcode": "AA1 1AA",
     |      "postcodeDate": "2021-05-13"
     |    }
     |  ],
@@ -541,7 +541,7 @@ trait CreatePlanRequestFixture {
     instalmentNumber: Int = 1,
     instalmentInterestAccrued: BigDecimal = 10,
     instalmentBalance: BigDecimal = 90,
-    addressPostcode: String = "NW9 5XW"
+    addressPostcode: String = "AA1 1AA"
   ) =
     s"""{
       |  "customerReference": "${customerReference.value}",

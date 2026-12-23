@@ -54,7 +54,7 @@ final class AffordableQuotesRequestSpec extends AnyFreeSpec {
               )
             ),
             customerPostcodes = List(
-              CustomerPostCode(PostCode("BN127ER"), postcodeDate = LocalDate.parse("2022-05-22"))
+              CustomerPostCode(PostCode("TE577AA"), postcodeDate = LocalDate.parse("2022-05-22"))
             ),
             regimeType = Some(SsttpRegimeType.VATC)
           )
@@ -65,7 +65,7 @@ final class AffordableQuotesRequestSpec extends AnyFreeSpec {
             |  "channelIdentifier" : "eSSTTP",
             |  "customerPostcodes" : [
             |    {
-            |      "addressPostcode" : "BN127ER",
+            |      "addressPostcode" : "TE577AA",
             |      "postcodeDate" : "2022-05-22"
             |    }
             |  ],
@@ -119,7 +119,7 @@ final class AffordableQuotesRequestSpec extends AnyFreeSpec {
               )
             ),
             customerPostcodes = List(
-              CustomerPostCode(PostCode("BN127ER"), postcodeDate = LocalDate.parse("2022-05-22"))
+              CustomerPostCode(PostCode("TE577AA"), postcodeDate = LocalDate.parse("2022-05-22"))
             ),
             regimeType = None
           )
@@ -130,7 +130,7 @@ final class AffordableQuotesRequestSpec extends AnyFreeSpec {
             |  "channelIdentifier" : "eSSTTP",
             |  "customerPostcodes" : [
             |    {
-            |      "addressPostcode" : "BN127ER",
+            |      "addressPostcode" : "TE577AA",
             |      "postcodeDate" : "2022-05-22"
             |    }
             |  ],
