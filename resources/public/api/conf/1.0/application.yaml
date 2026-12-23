@@ -625,9 +625,9 @@ paths:
                   interestStartDate: '2022-05-22'
                   debtItemOriginalDueDate: '2022-05-22'
               customerPostcodes:
-                - addressPostcode: BN127ER
+                - addressPostcode: TE577AA
                   postcodeDate: '2022-05-22'
-                - addressPostcode: BN129ER
+                - addressPostcode: TE570AA
                   postcodeDate: '2022-04-30'
       responses:
         '200':
@@ -765,7 +765,7 @@ paths:
                       emailSource: ETMP
                     postCode: W1A 1ZZ
                     postcodeHistory:
-                      - addressPostcode: BN12 9ER
+                      - addressPostcode: TE57 0AA
                         postcodeDate: '2022-04-30'
                 customerSignals:
                   - signalType: Insolvency
