@@ -17,9 +17,9 @@
 package uk.gov.hmrc.timetopayproxy.testutils.schematestutils.impl
 
 import cats.data.ValidatedNel
-import com.fasterxml.jackson.databind.node.{ MissingNode, ObjectNode }
-import com.fasterxml.jackson.databind.{ JsonNode, ObjectMapper }
-import com.fasterxml.jackson.dataformat.yaml.YAMLFactory
+import tools.jackson.databind.node.{ MissingNode, ObjectNode }
+import tools.jackson.databind.{ JsonNode, ObjectMapper }
+import tools.jackson.dataformat.yaml.YAMLFactory
 import com.networknt.schema.dialect.Dialects
 import com.networknt.schema.path.{ NodePath, PathType }
 import com.networknt.schema.{ Schema, SchemaRegistry, SchemaRegistryConfig, SpecificationVersion }
@@ -130,7 +130,7 @@ object DebtTransSchemaValidator {
     metaSchemaValidation match {
       case None                           => ()
       case Some(expectedValidationResult) =>
-        val actualVersion = fullOpenApiNode.path("openapi").asText("")
+        val actualVersion = fullOpenApiNode.path("openapi").asString("")
         val validator = MetaSchemas.yamlSchemaSchema(version = actualVersion)
 
         val errors = validator.validateFromPathAndGetErrors(jsonOrYamlPath = openApiYamlFilename)
@@ -144,7 +144,7 @@ object DebtTransSchemaValidator {
       val componentsSchemasPath: NodePath =
         new NodePath(PathType.JSON_POINTER).append("components").append("schemas")
 
-      val mutableRoot: JsonNode = fullOpenApiNode.deepCopy[JsonNode]
+      val mutableRoot: JsonNode = fullOpenApiNode.deepCopy
       val schemasNode: JsonNode =
         Option(JsonNodes.get[JsonNode](mutableRoot, componentsSchemasPath))
           .getOrElse(MissingNode.getInstance())
@@ -203,7 +203,7 @@ object DebtTransSchemaValidator {
     metaSchemaValidation match {
       case None                           => ()
       case Some(expectedValidationResult) =>
-        val actualVersion = fullOpenApiNode.path("openapi").asText("")
+        val actualVersion = fullOpenApiNode.path("openapi").asString("")
         val validator = MetaSchemas.yamlSchemaSchema(version = actualVersion)
 
         val errors = validator.validateFromPathAndGetErrors(jsonOrYamlPath = openApiYamlFilename)
@@ -216,7 +216,7 @@ object DebtTransSchemaValidator {
     private val schema: Schema = {
       val responseSchemaPath: NodePath = buildNodePathFromString(subschemaPath)
 
-      val mutableRoot: JsonNode = fullOpenApiNode.deepCopy[JsonNode]
+      val mutableRoot: JsonNode = fullOpenApiNode.deepCopy
       val schemasNode: JsonNode =
         Option(JsonNodes.get[JsonNode](mutableRoot, responseSchemaPath))
           .getOrElse(MissingNode.getInstance())
@@ -302,7 +302,7 @@ object DebtTransSchemaValidator {
         val jsonObjectNode = node.asInstanceOf[ObjectNode]
 
         Option(jsonObjectNode.get("pattern")).foreach { patternNode =>
-          val oldPattern = patternNode.asText()
+          val oldPattern = patternNode.asString()
           val newPattern = RegexFlavourTranslator.ecmaScriptRegexFlavourToJavaFlavour(
             esPattern = oldPattern,
             locationContext = s"schema in file $openApiYamlFilename"
@@ -316,7 +316,7 @@ object DebtTransSchemaValidator {
         jsonObjectNode.properties().asScala.foreach(entry => rewriteRegexPatterns(entry.getValue, openApiYamlFilename))
 
       } else if (node.isArray) {
-        node.elements().asScala.foreach(rewriteRegexPatterns(_, openApiYamlFilename))
+        node.values().asScala.foreach(rewriteRegexPatterns(_, openApiYamlFilename))
       }
 
     /** Recursively injects {{{"additionalProperties": false}}} into every object schema node that has "properties" but
@@ -336,7 +336,7 @@ object DebtTransSchemaValidator {
         obj.properties().asScala.foreach(entry => injectAdditionalPropertiesFalse(entry.getValue))
 
       } else if (node.isArray) {
-        node.elements().asScala.foreach(injectAdditionalPropertiesFalse)
+        node.values().asScala.foreach(injectAdditionalPropertiesFalse)
       }
 
     def createSchemaRegistryConfig(): SchemaRegistryConfig =
