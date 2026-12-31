@@ -16,7 +16,7 @@
 
 package uk.gov.hmrc.timetopayproxy.support
 
-import com.fasterxml.jackson.databind.{ JsonNode, ObjectMapper }
+import tools.jackson.databind.{ JsonNode, ObjectMapper }
 import com.networknt.schema.regex.JDKRegularExpressionFactory
 import com.networknt.schema.resource.SchemaLoader
 import com.networknt.schema.*
